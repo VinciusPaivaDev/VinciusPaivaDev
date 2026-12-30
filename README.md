@@ -3,9 +3,9 @@
 
 <!-- Snake dos commits -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ViniciusPaivaDev/ViniciusPaivaDev/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ViniciusPaivaDev/ViniciusPaivaDev/output/github-snake.svg">
-  <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/ViniciusPaivaDev/ViniciusPaivaDev/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset=https://raw.githubusercontent.com/VinciusPaivaDev/VinciusPaivaDev/refs/heads/output/github-snake-dark.svg>
+  <source media="(prefers-color-scheme: light)" srcset=https://raw.githubusercontent.com/ViniciusPaivaDev/ViniciusPaivaDev/output/github-snake.svg>
+  <img alt="Cobrinha comendo o gráfico de contribuições" src=https://raw.githubusercontent.com/ViniciusPaivaDev/ViniciusPaivaDev/output/github-snake-dark.svg>
 </picture>
 
 </br>
